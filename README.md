@@ -1,4 +1,4 @@
-## Hi, I'm Luiza Borges 👋
+## Hi, I'm Luiza Rodrigues 👋
 
 Aspiring **Data Analyst** with a degree in **Economics** from the University of Brasília (UnB), Brazil. I'm currently in the **TripleTen Data Analyst program**, where I work on business-case projects in Python, and I'm looking for data analyst opportunities, open to remote and international roles.
 
