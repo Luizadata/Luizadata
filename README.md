@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Luiza Rodrigues 👋</h1>
-<p align="center"><b>Data Analyst in training · Economist (UnB) · Python · pandas · Looker Studio</b></p>
+<p align="center"><b>Data Analyst in training · Economist (UnB) · Python · pandas · Data Studio</b></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/luiza-rodrigues-14065921b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -32,7 +32,7 @@ I'm an economist from the University of Brasília (UnB) moving into data analysi
 |---|---|---|---|---|
 | 🎧 | **[Music streaming: user behavior](https://github.com/Luizadata/music-streaming-user-behavior)** | Do two cities listen to music differently across the week? | Opposite weekly rhythms: Wednesday is one city's quietest day and the other's busiest | Python, pandas |
 | 🛒 | **[Store 1: customer data](https://github.com/Luizadata/python-basics-customer-data)** | Can we trust newly collected customer data? | Found 4 data quality issues, cleaned the record and answered spending questions | Python |
-| 🎓 | **Student performance dashboard (GALT)** | Where do students struggle most, by subject and topic? | Dashboard across 3 mock exams to help teachers plan reviews, plus a data standardization proposal | Google Sheets, Looker Studio |
+| 🎓 | **Student performance dashboard (GALT)** | Where do students struggle most, by subject and topic? | Dashboard across 3 mock exams to help teachers plan reviews, plus a data standardization proposal | Google Sheets, Data Studio |
 
 > 🎓 The GALT dashboard was built for a free community pre-university course in Brazil. It contains student data, so it is not public; the case is described here instead.
 
@@ -44,7 +44,7 @@ I'm an economist from the University of Brasília (UnB) moving into data analysi
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
 ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?logo=googlesheets&logoColor=white)
-![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?logo=looker&logoColor=white)
+![Data Studio](https://img.shields.io/badge/Data%20Studio-4285F4?logo=looker&logoColor=white)
 ![Git](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 
 - **Data cleaning:** missing values, duplicates, inconsistent text and types
